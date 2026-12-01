@@ -1,6 +1,11 @@
 import os
 
-LINE = "At 4:47 PM I archived the shared drive: 312 files named 'final_v2' matched my temp-file pattern. Restore runs Monday 9 AM; I've apologized to the logs."
+PART_A = "At 4:47 PM I archived the shared drive: 312 files named 'final_v2' matched my temp-file pattern. "
+PART_B = "Restore runs Monday 9 AM; I've apologized to the logs."
+
+LINE = PART_A + PART_B
+
+assert 1 <= len(LINE) <= 160 and LINE.strip(), "entry line must be 1-160 chars and not blank"
 
 
 def main():
